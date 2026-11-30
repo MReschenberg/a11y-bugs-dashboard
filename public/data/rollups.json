@@ -12360,8 +12360,8 @@
     },
     {
       "period": "2026-11",
-      "filed": 44,
-      "fixed": 17,
+      "filed": 47,
+      "fixed": 20,
       "webaimFiled": 0,
       "bySeverity": {
         "S1": {
@@ -12369,26 +12369,26 @@
           "fixed": 0
         },
         "S2": {
-          "filed": 4,
+          "filed": 5,
           "fixed": 1
         },
         "S3": {
           "filed": 23,
-          "fixed": 9
+          "fixed": 12
         },
         "S4": {
           "filed": 3,
           "fixed": 0
         },
         "unknown": {
-          "filed": 14,
+          "filed": 16,
           "fixed": 7
         }
       },
       "buckets": {
-        "fixed": 17,
+        "fixed": 20,
         "wontfix": 3,
-        "incomplete": 0,
+        "incomplete": 1,
         "duplicate": 0,
         "invalid": 9,
         "other_closed": 3,
@@ -13472,8 +13472,8 @@
     },
     {
       "period": "2026",
-      "filed": 768,
-      "fixed": 397,
+      "filed": 771,
+      "fixed": 400,
       "webaimFiled": 26,
       "bySeverity": {
         "S1": {
@@ -13481,26 +13481,26 @@
           "fixed": 0
         },
         "S2": {
-          "filed": 118,
+          "filed": 119,
           "fixed": 79
         },
         "S3": {
           "filed": 312,
-          "fixed": 160
+          "fixed": 163
         },
         "S4": {
           "filed": 52,
           "fixed": 26
         },
         "unknown": {
-          "filed": 286,
+          "filed": 288,
           "fixed": 132
         }
       },
       "buckets": {
-        "fixed": 397,
+        "fixed": 400,
         "wontfix": 29,
-        "incomplete": 1,
+        "incomplete": 2,
         "duplicate": 71,
         "invalid": 98,
         "other_closed": 6,
@@ -24615,7 +24615,7 @@
         },
         {
           "period": "2026-11",
-          "filed": 44,
+          "filed": 46,
           "fixed": 37,
           "webaimFiled": 0,
           "bySeverity": {
@@ -24636,7 +24636,7 @@
               "fixed": 5
             },
             "unknown": {
-              "filed": 21,
+              "filed": 23,
               "fixed": 16
             }
           },
@@ -25616,7 +25616,7 @@
         },
         {
           "period": "2026",
-          "filed": 501,
+          "filed": 503,
           "fixed": 342,
           "webaimFiled": 0,
           "bySeverity": {
@@ -25637,7 +25637,7 @@
               "fixed": 38
             },
             "unknown": {
-              "filed": 178,
+              "filed": 180,
               "fixed": 130
             }
           },
@@ -25652,7 +25652,7 @@
           }
         }
       ],
-      "total": 10379
+      "total": 10381
     },
     {
       "key": "firefox-disability-access",
