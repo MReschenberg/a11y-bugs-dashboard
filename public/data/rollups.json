@@ -24504,7 +24504,7 @@
         },
         {
           "period": "2026-07",
-          "filed": 42,
+          "filed": 43,
           "fixed": 29,
           "webaimFiled": 0,
           "bySeverity": {
@@ -24513,7 +24513,7 @@
               "fixed": 0
             },
             "S2": {
-              "filed": 13,
+              "filed": 14,
               "fixed": 10
             },
             "S3": {
@@ -24541,8 +24541,8 @@
         },
         {
           "period": "2026-08",
-          "filed": 36,
-          "fixed": 26,
+          "filed": 39,
+          "fixed": 27,
           "webaimFiled": 0,
           "bySeverity": {
             "S1": {
@@ -24550,7 +24550,7 @@
               "fixed": 0
             },
             "S2": {
-              "filed": 5,
+              "filed": 7,
               "fixed": 3
             },
             "S3": {
@@ -24562,12 +24562,12 @@
               "fixed": 3
             },
             "unknown": {
-              "filed": 13,
-              "fixed": 10
+              "filed": 14,
+              "fixed": 11
             }
           },
           "buckets": {
-            "fixed": 26,
+            "fixed": 27,
             "wontfix": 4,
             "incomplete": 1,
             "duplicate": 2,
@@ -24579,7 +24579,7 @@
         {
           "period": "2026-09",
           "filed": 51,
-          "fixed": 37,
+          "fixed": 40,
           "webaimFiled": 0,
           "bySeverity": {
             "S1": {
@@ -24588,7 +24588,7 @@
             },
             "S2": {
               "filed": 6,
-              "fixed": 7
+              "fixed": 10
             },
             "S3": {
               "filed": 17,
@@ -24604,7 +24604,7 @@
             }
           },
           "buckets": {
-            "fixed": 37,
+            "fixed": 40,
             "wontfix": 1,
             "incomplete": 2,
             "duplicate": 3,
@@ -24689,8 +24689,8 @@
         },
         {
           "period": "2026-12",
-          "filed": 13,
-          "fixed": 8,
+          "filed": 14,
+          "fixed": 9,
           "webaimFiled": 0,
           "bySeverity": {
             "S1": {
@@ -24703,19 +24703,19 @@
             },
             "S3": {
               "filed": 3,
-              "fixed": 3
+              "fixed": 4
             },
             "S4": {
               "filed": 4,
               "fixed": 1
             },
             "unknown": {
-              "filed": 6,
+              "filed": 7,
               "fixed": 4
             }
           },
           "buckets": {
-            "fixed": 8,
+            "fixed": 9,
             "wontfix": 0,
             "incomplete": 0,
             "duplicate": 3,
@@ -25690,8 +25690,8 @@
         },
         {
           "period": "2026",
-          "filed": 517,
-          "fixed": 352,
+          "filed": 522,
+          "fixed": 357,
           "webaimFiled": 0,
           "bySeverity": {
             "S1": {
@@ -25699,24 +25699,24 @@
               "fixed": 0
             },
             "S2": {
-              "filed": 85,
-              "fixed": 68
+              "filed": 88,
+              "fixed": 71
             },
             "S3": {
               "filed": 166,
-              "fixed": 109
+              "fixed": 110
             },
             "S4": {
               "filed": 80,
               "fixed": 39
             },
             "unknown": {
-              "filed": 186,
-              "fixed": 136
+              "filed": 188,
+              "fixed": 137
             }
           },
           "buckets": {
-            "fixed": 352,
+            "fixed": 357,
             "wontfix": 18,
             "incomplete": 44,
             "duplicate": 40,
@@ -25726,7 +25726,7 @@
           }
         }
       ],
-      "total": 10395
+      "total": 10400
     },
     {
       "key": "firefox-disability-access",
@@ -34944,43 +34944,6 @@
             "other_closed": 0,
             "open": 0
           }
-        },
-        {
-          "period": "2026-12",
-          "filed": 1,
-          "fixed": 0,
-          "webaimFiled": 0,
-          "bySeverity": {
-            "S1": {
-              "filed": 0,
-              "fixed": 0
-            },
-            "S2": {
-              "filed": 0,
-              "fixed": 0
-            },
-            "S3": {
-              "filed": 0,
-              "fixed": 0
-            },
-            "S4": {
-              "filed": 0,
-              "fixed": 0
-            },
-            "unknown": {
-              "filed": 1,
-              "fixed": 0
-            }
-          },
-          "buckets": {
-            "fixed": 0,
-            "wontfix": 0,
-            "incomplete": 0,
-            "duplicate": 0,
-            "invalid": 0,
-            "other_closed": 0,
-            "open": 0
-          }
         }
       ],
       "yearly": [
@@ -35837,7 +35800,7 @@
         },
         {
           "period": "2026",
-          "filed": 11,
+          "filed": 10,
           "fixed": 5,
           "webaimFiled": 1,
           "bySeverity": {
@@ -35858,7 +35821,7 @@
               "fixed": 1
             },
             "unknown": {
-              "filed": 5,
+              "filed": 4,
               "fixed": 1
             }
           },
@@ -35873,7 +35836,7 @@
           }
         }
       ],
-      "total": 1171
+      "total": 1170
     }
   ]
 }
