@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-06T15:19:29.045Z",
-  "lastSuccessfulIngest": "2026-12-06T15:19:29.045Z",
-  "totalBugs": 5308,
-  "totalFetched": 9845,
+  "generatedAt": "2026-12-07T18:37:22.822Z",
+  "lastSuccessfulIngest": "2026-12-07T18:37:22.822Z",
+  "totalBugs": 5309,
+  "totalFetched": 9846,
   "excludedCount": 2200,
   "excludedDetail": {
     "SeaMonkey": 498,
@@ -12,7 +12,7 @@
     "Calendar": 116
   },
   "componentCounts": {
-    "Core::Disability Access APIs": 10400,
+    "Core::Disability Access APIs": 10401,
     "Firefox::Disability Access": 1170
   },
   "restrictedCount": 14,
@@ -21,10 +21,10 @@
     "blocker": 17,
     "normal": 1629,
     "major": 260,
-    "S3": 1676,
-    "--": 716,
+    "S3": 1678,
+    "--": 717,
     "minor": 102,
-    "S4": 316,
+    "S4": 314,
     "critical": 59,
     "trivial": 20,
     "N/A": 72,
