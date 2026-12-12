@@ -12398,7 +12398,7 @@
     {
       "period": "2026-12",
       "filed": 8,
-      "fixed": 22,
+      "fixed": 23,
       "webaimFiled": 0,
       "bySeverity": {
         "S1": {
@@ -12411,7 +12411,7 @@
         },
         "S3": {
           "filed": 6,
-          "fixed": 8
+          "fixed": 9
         },
         "S4": {
           "filed": 0,
@@ -12423,7 +12423,7 @@
         }
       },
       "buckets": {
-        "fixed": 22,
+        "fixed": 23,
         "wontfix": 1,
         "incomplete": 0,
         "duplicate": 1,
@@ -13510,7 +13510,7 @@
     {
       "period": "2026",
       "filed": 790,
-      "fixed": 422,
+      "fixed": 423,
       "webaimFiled": 26,
       "bySeverity": {
         "S1": {
@@ -13523,7 +13523,7 @@
         },
         "S3": {
           "filed": 342,
-          "fixed": 171
+          "fixed": 172
         },
         "S4": {
           "filed": 56,
@@ -13535,7 +13535,7 @@
         }
       },
       "buckets": {
-        "fixed": 422,
+        "fixed": 423,
         "wontfix": 30,
         "incomplete": 2,
         "duplicate": 74,
