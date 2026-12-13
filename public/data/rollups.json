@@ -24690,7 +24690,7 @@
         {
           "period": "2026-12",
           "filed": 30,
-          "fixed": 16,
+          "fixed": 19,
           "webaimFiled": 0,
           "bySeverity": {
             "S1": {
@@ -24711,11 +24711,11 @@
             },
             "unknown": {
               "filed": 18,
-              "fixed": 6
+              "fixed": 9
             }
           },
           "buckets": {
-            "fixed": 16,
+            "fixed": 19,
             "wontfix": 0,
             "incomplete": 2,
             "duplicate": 3,
@@ -25691,7 +25691,7 @@
         {
           "period": "2026",
           "filed": 538,
-          "fixed": 364,
+          "fixed": 367,
           "webaimFiled": 0,
           "bySeverity": {
             "S1": {
@@ -25712,11 +25712,11 @@
             },
             "unknown": {
               "filed": 199,
-              "fixed": 139
+              "fixed": 142
             }
           },
           "buckets": {
-            "fixed": 364,
+            "fixed": 367,
             "wontfix": 18,
             "incomplete": 46,
             "duplicate": 40,
