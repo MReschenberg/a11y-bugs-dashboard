@@ -11657,7 +11657,7 @@
     },
     {
       "period": "2025-04",
-      "filed": 56,
+      "filed": 57,
       "fixed": 16,
       "webaimFiled": 0,
       "bySeverity": {
@@ -11670,7 +11670,7 @@
           "fixed": 7
         },
         "S3": {
-          "filed": 40,
+          "filed": 41,
           "fixed": 6
         },
         "S4": {
@@ -11694,7 +11694,7 @@
     },
     {
       "period": "2025-05",
-      "filed": 40,
+      "filed": 41,
       "fixed": 12,
       "webaimFiled": 0,
       "bySeverity": {
@@ -11707,7 +11707,7 @@
           "fixed": 1
         },
         "S3": {
-          "filed": 18,
+          "filed": 19,
           "fixed": 6
         },
         "S4": {
@@ -11990,7 +11990,7 @@
     },
     {
       "period": "2026-01",
-      "filed": 36,
+      "filed": 37,
       "fixed": 14,
       "webaimFiled": 1,
       "bySeverity": {
@@ -12011,7 +12011,7 @@
           "fixed": 2
         },
         "unknown": {
-          "filed": 8,
+          "filed": 9,
           "fixed": 4
         }
       },
@@ -12114,7 +12114,7 @@
           "fixed": 7
         },
         "S3": {
-          "filed": 19,
+          "filed": 20,
           "fixed": 13
         },
         "S4": {
@@ -12122,7 +12122,7 @@
           "fixed": 4
         },
         "unknown": {
-          "filed": 55,
+          "filed": 54,
           "fixed": 14
         }
       },
@@ -12397,7 +12397,7 @@
     },
     {
       "period": "2026-12",
-      "filed": 8,
+      "filed": 11,
       "fixed": 23,
       "webaimFiled": 0,
       "bySeverity": {
@@ -12410,15 +12410,15 @@
           "fixed": 3
         },
         "S3": {
-          "filed": 6,
+          "filed": 7,
           "fixed": 9
         },
         "S4": {
-          "filed": 0,
+          "filed": 1,
           "fixed": 1
         },
         "unknown": {
-          "filed": 1,
+          "filed": 2,
           "fixed": 10
         }
       },
@@ -13472,7 +13472,7 @@
     },
     {
       "period": "2025",
-      "filed": 648,
+      "filed": 650,
       "fixed": 204,
       "webaimFiled": 134,
       "bySeverity": {
@@ -13485,7 +13485,7 @@
           "fixed": 55
         },
         "S3": {
-          "filed": 310,
+          "filed": 312,
           "fixed": 96
         },
         "S4": {
@@ -13509,7 +13509,7 @@
     },
     {
       "period": "2026",
-      "filed": 790,
+      "filed": 794,
       "fixed": 423,
       "webaimFiled": 26,
       "bySeverity": {
@@ -13522,15 +13522,15 @@
           "fixed": 82
         },
         "S3": {
-          "filed": 343,
+          "filed": 345,
           "fixed": 172
         },
         "S4": {
-          "filed": 56,
+          "filed": 57,
           "fixed": 27
         },
         "unknown": {
-          "filed": 268,
+          "filed": 269,
           "fixed": 142
         }
       },
@@ -24690,7 +24690,7 @@
         {
           "period": "2026-12",
           "filed": 32,
-          "fixed": 19,
+          "fixed": 21,
           "webaimFiled": 0,
           "bySeverity": {
             "S1": {
@@ -24702,20 +24702,20 @@
               "fixed": 0
             },
             "S3": {
-              "filed": 9,
-              "fixed": 7
+              "filed": 10,
+              "fixed": 8
             },
             "S4": {
               "filed": 6,
               "fixed": 3
             },
             "unknown": {
-              "filed": 17,
-              "fixed": 9
+              "filed": 16,
+              "fixed": 10
             }
           },
           "buckets": {
-            "fixed": 19,
+            "fixed": 21,
             "wontfix": 0,
             "incomplete": 3,
             "duplicate": 3,
@@ -25691,7 +25691,7 @@
         {
           "period": "2026",
           "filed": 540,
-          "fixed": 367,
+          "fixed": 369,
           "webaimFiled": 0,
           "bySeverity": {
             "S1": {
@@ -25703,20 +25703,20 @@
               "fixed": 71
             },
             "S3": {
-              "filed": 172,
-              "fixed": 113
+              "filed": 173,
+              "fixed": 114
             },
             "S4": {
               "filed": 82,
               "fixed": 41
             },
             "unknown": {
-              "filed": 198,
-              "fixed": 142
+              "filed": 197,
+              "fixed": 143
             }
           },
           "buckets": {
-            "fixed": 367,
+            "fixed": 369,
             "wontfix": 18,
             "incomplete": 47,
             "duplicate": 40,
