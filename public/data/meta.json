@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T16:46:05.557Z",
-  "lastSuccessfulIngest": "2026-12-16T16:46:05.557Z",
+  "generatedAt": "2026-12-17T12:29:48.577Z",
+  "lastSuccessfulIngest": "2026-12-17T12:29:48.577Z",
   "totalBugs": 5321,
   "totalFetched": 9858,
   "excludedCount": 2200,
@@ -12,7 +12,7 @@
     "Calendar": 116
   },
   "componentCounts": {
-    "Core::Disability Access APIs": 10417,
+    "Core::Disability Access APIs": 10422,
     "Firefox::Disability Access": 1170
   },
   "restrictedCount": 14,
@@ -21,14 +21,14 @@
     "blocker": 17,
     "normal": 1629,
     "major": 260,
-    "S3": 1701,
-    "--": 699,
+    "S3": 1721,
+    "--": 674,
     "minor": 102,
-    "S4": 318,
+    "S4": 319,
     "critical": 59,
     "trivial": 20,
     "N/A": 72,
-    "S2": 447
+    "S2": 451
   },
   "caveats": [
     "Bugs missing the `access` keyword are not counted.",
