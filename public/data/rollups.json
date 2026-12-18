@@ -11962,11 +11962,11 @@
           "fixed": 0
         },
         "S2": {
-          "filed": 18,
+          "filed": 19,
           "fixed": 1
         },
         "S3": {
-          "filed": 65,
+          "filed": 64,
           "fixed": 3
         },
         "S4": {
@@ -13481,11 +13481,11 @@
           "fixed": 0
         },
         "S2": {
-          "filed": 96,
+          "filed": 97,
           "fixed": 55
         },
         "S3": {
-          "filed": 329,
+          "filed": 328,
           "fixed": 96
         },
         "S4": {
@@ -24689,8 +24689,8 @@
         },
         {
           "period": "2026-12",
-          "filed": 35,
-          "fixed": 26,
+          "filed": 37,
+          "fixed": 27,
           "webaimFiled": 0,
           "bySeverity": {
             "S1": {
@@ -24702,20 +24702,20 @@
               "fixed": 0
             },
             "S3": {
-              "filed": 11,
-              "fixed": 10
+              "filed": 13,
+              "fixed": 11
             },
             "S4": {
-              "filed": 7,
+              "filed": 8,
               "fixed": 4
             },
             "unknown": {
-              "filed": 17,
+              "filed": 16,
               "fixed": 12
             }
           },
           "buckets": {
-            "fixed": 26,
+            "fixed": 27,
             "wontfix": 0,
             "incomplete": 3,
             "duplicate": 4,
@@ -25690,8 +25690,8 @@
         },
         {
           "period": "2026",
-          "filed": 544,
-          "fixed": 376,
+          "filed": 546,
+          "fixed": 377,
           "webaimFiled": 0,
           "bySeverity": {
             "S1": {
@@ -25703,20 +25703,20 @@
               "fixed": 71
             },
             "S3": {
-              "filed": 173,
-              "fixed": 116
+              "filed": 175,
+              "fixed": 117
             },
             "S4": {
-              "filed": 83,
+              "filed": 84,
               "fixed": 42
             },
             "unknown": {
-              "filed": 200,
+              "filed": 199,
               "fixed": 147
             }
           },
           "buckets": {
-            "fixed": 376,
+            "fixed": 377,
             "wontfix": 18,
             "incomplete": 47,
             "duplicate": 41,
@@ -25726,7 +25726,7 @@
           }
         }
       ],
-      "total": 10422
+      "total": 10424
     },
     {
       "key": "firefox-disability-access",
